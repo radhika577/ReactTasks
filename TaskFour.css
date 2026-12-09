@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.counter-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #080808, #241313);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.counter-card {
+    width: 340px;
+    padding: 30px 25px;
+    background: #111;
+    border: 2px solid #b6a34a;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.15);
+}
+
+.task-title {
+    background: red;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.app-title {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.count-label {
+    color: #aaa;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.count {
+    color: #ffdf00;
+    font-size: 65px;
+    margin: 20px 0;
+    text-shadow: 0 0 15px #ffdf00;
+}
+
+.counter-card button {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.increment {
+    background: #ffc400;
+    color: black;
+}
+
+.decrement {
+    background: #f32121;
+    color: white;
+}
+
+.reset {
+    background: #ddd;
+    color: black;
+}
+
+.counter-card button:hover {
+    transform: scale(1.04);
+    filter: brightness(1.1);
+}

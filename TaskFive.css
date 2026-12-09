@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.like-page {
+    min-height: 100vh;
+    background: #080808;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.like-card {
+    width: 400px;
+    height: 350px;
+    background: linear-gradient(145deg, #222, #111);
+    border: 1px solid #333;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px #222;
+}
+
+.like-card h1 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.like-card p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.heart-btn {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 2px solid #444;
+    background: transparent;
+    font-size: 65px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.heart-btn:hover {
+    transform: scale(1.08);
+}
+
+.heart-btn:active {
+    transform: scale(1.15);
+    border: 2px solid #ff2768;
+    box-shadow: 0 0 15px #ff2768,
+                0 0 30px rgba(255, 39, 104, 0.5);
+}
