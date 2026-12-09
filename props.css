@@ -1,0 +1,132 @@
+/* .card {
+  border: 5px solid black;
+  width: 300px;
+  height: 400px;
+  margin: 25px;
+  border-radius: 10px;
+  background-color: #aaa;
+  display: inline-block;
+}
+.card img {
+  height: 70%;
+  width: 100%;
+}
+.card h2,
+.card h4 {
+  text-align: center;
+  font-family: Algerian;
+}
+.card:hover {
+  box-shadow: 5px 5px 5px 5px #ccc;
+} */
+
+/* ---------------------------------------------------- */
+
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    position: relative;
+    width: 100%;
+    max-width: 200px;
+    height: 280px;
+    margin: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.4s ;
+    animation: fadeIn 0.8s ease forwards;
+}
+
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.card h1 {
+    position: absolute;
+    bottom: -15px;
+    left: 2px;
+    font-size: 80px;
+    font-weight: 900;
+    color: white;
+
+    -webkit-text-stroke: 1px white;
+    -webkit-text-fill-color: black;
+}
+
+.card:hover {
+    transform: scale(1.08);
+    
+    z-index: 5;
+} 
+
+.card:hover img {
+    filter: none;
+} 
+
+ .card:hover h1 {
+    color: #e50914;
+    transform: translateY(-8px);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        
+    }
+
+    to {
+        opacity: 1;
+        
+    }
+} 
+
+@media (max-width: 768px) {
+    .card {
+        width: 160px;
+        height: 230px;
+        margin: 20px;
+    }
+
+    .card h1 {
+        font-size: 85px;
+        left: -16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 130px;
+        height: 190px;
+        margin: 15px;
+    }
+
+    .card h1 {
+        font-size: 70px;
+        left: -14px;
+        bottom: -10px;
+        -webkit-text-stroke: 2px white;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .card img,
+    .card h1 {
+        animation: none;
+        transition: none;
+    }
+}
